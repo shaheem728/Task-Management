@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+*{
+  font-family: "League Spartan", sans-serif;
+}
+
+@import "tailwindcss";
+
+
+.box-layout{
+ @apply  my-5 h-[75%] w-lvh  bg-[#F8F9FACC] shadow-2xl flex flex-col items-center justify-center rounded-4xl
+}
+
+.input-box{
+    @apply w-80  gap-3 text-sm text-black bg-white  py-3  mt-3  ;
+}
+.input-task{
+    @apply w-full gap-3 text-[15px] text-black bg-[#F8F9FA] rounded-sm  py-3 mx-3 mt-2  ;
+}
+.custom-input::placeholder {
+  color: black;
+  font-size: larger;
+}
+
+.submit-button{
+  @apply w-40 h-12 bg-white rounded-xl my-14  shadow-xl/30  font-medium text-base
+}
+
+.tag{
+  @apply rounded-2xl py-1 px-2 text-lg border-1 h-auto  font-medium border-slate-300 text-gray-600
+}
+.reapet-button{
+  @apply px-4 py-2 text-lg bg-gray-300 w-full text-gray-600 hover:bg-white hover:rounded-full  focus:z-10   focus:bg-[#F8F9FA]
+}
+
+/* Calendar container */
+.react-calendar {
+  border:none !important ;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Selected date */
+.react-calendar__tile--active {
+  background: #00ff37 !important;
+  color: black !important;
+  border-radius:10em;
+}
+
+/* Navigation buttons */
+.react-calendar__navigation button {
+  font-weight: bold;
+  background: none;
+  border: none;
+  font-size: 16px;
+}
+
+/* Highlight today */
+.react-calendar__tile--now {
+  background: #00ff37 !important;
+  border-radius: 10em;
+}
+
+
+
