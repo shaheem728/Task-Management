@@ -6,6 +6,7 @@ import NewTask from './components/NewTask'
 import TodoList from './components/TodoList'
 import { ToastContainer } from 'react-toastify';
 import UseProvider from './context/useContext';
+import NotFound from './components/NotFound'
 function App() { 
  
   return (
@@ -15,7 +16,9 @@ function App() {
         <Route path='/' element={<Register/>}/>
         <Route path='/login' element={<Login/>}/>
         <Route path='/newTask' element={<NewTask/>}/> 
-        <Route path='/todoList' element={<TodoList/>}/> 
+        <Route path='/todoList' element={<TodoList/>}/>
+        {/* Catch-all route for 404 */}
+        <Route path="*" element={<NotFound />} /> 
       </Routes>
     </Router>
     <ToastContainer />
